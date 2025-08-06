@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Contacto</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <nav>
+        <ul>
+            <li><a href="login.html"></li>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="lasmejores.html">Top mejores peliculas</a></li>
+            <li><a href="servicios.html">catalogo</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section>
+    <h1>Contáctame</h1>
+    <form onsubmit="return enviarFormulario()">
+        <label>Nombre:</label>
+        <input type="text" id="nombre" required><br>
+
+        <label>Correo:</label>
+        <input type="email" id="correo" required><br>
+
+        <label>Mensaje:</label>
+        <textarea id="mensaje" required></textarea><br>
+
+        <button type="submit">Enviar</button>
+    </form>
+</section>
+<section>
+    <h1>¿Quieres recomendarnos una película?</h1>
+    <p>Déjanos tu nombre, tu correo y el nombre de la película que te gustaría que reseñemos.</p>
+
+    <form onsubmit="return enviarFormulario()">
+        <label>Nombre:</label>
+        <input type="text" id="nombre" required><br>
+
+        <label>Correo:</label>
+        <input type="email" id="correo" required><br>
+
+        <label>Película o mensaje:</label>
+        <textarea id="mensaje" required></textarea><br>
+
+        <button type="submit">Enviar</button>
+    </form>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,208 @@
+body {
+    font-family: sans-serif;
+    background: #f2f2f2;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+  background: linear-gradient(90deg, #6a11cb, #2575fc); /* degradado morado a azul */
+  color: white;
+  padding: 30px;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+  text-align: center; /* centra el texto */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+header :hover
+{
+   text-decoration: none;
+   background-color: #00ffff;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+section {
+    padding: 40px;
+    text-align: center;
+}
+
+.imagen-principal {
+    width: 100%;
+    max-width: 900px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+.peliculas {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 20px;
+    justify-items: center;
+}
+
+.pelicula {
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.3s;
+    max-width: 220px;
+}
+
+.pelicula:hover {
+    transform: scale(1.05);
+}
+
+.pelicula img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+}
+
+.pelicula h3 {
+    margin: 10px 0 5px;
+    font-size: 18px;
+}
+
+.pelicula p {
+    font-size: 14px;
+    padding: 0 10px 10px;
+    color: #555;
+}
+body {
+    background: linear-gradient(135deg,  #000008, #040442);
+    color: #f55207;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;;
+}
+h1, h2, h3 {
+  color: #00BFFF;
+  }
+  p {
+  color: #e0e0e0; /* Gris claro */
+}
+.bienvenida h1 {
+  color: #FFD700; /* Amarillo dorado */
+}
+
+/* Para enlaces (como "Cartelera") */
+a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+/* Enlaces al pasar el mouse */
+a:hover {
+  color: #00ffff; /* Cian al hacer hover */
+}
+
+.login-container {
+    max-width: 400px;
+    margin: 80px auto;
+    padding: 20px;
+    background: #ffffff10;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+    text-align: center;
+}
+
+.login-container h2 {
+    color: #00BFFF;
+}
+
+.login-container input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 5px;
+}
+
+.login-container button {
+    padding: 10px 20px;
+    background-color: #00BFFF;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.login-container button:hover {
+    background-color: #008CBA;
+}
+
+.navbar {
+    background-color: #333;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.navbar a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+.navbar a:hover {
+    text-decoration: underline;
+}
+header h1 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+  color: #00ffff;
+  text-shadow: 1px 1px 3px black;
+  text-align: center;
+}
+
+header p {
+  font-size: 1.1em;
+  text-align: center;
+  color: #e0e0e0;
+}
+
+nav ul li a:hover {
+  color: #00ffff;
+  text-decoration: underline;
+}
+
+
+.main-header {
+  background: linear-gradient(90deg,    #000008, #040442); /* degradado azul oscuro */
+  color: #00d8ff; /* un azul vibrante para el título */
+  padding: 50px 20px;
+  border-radius: 0 0 30px 30px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.5);
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+
+
+

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Contacto</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+
+
+    <nav class="navbar">
+        <a href="#">CineTop</a>
+        <div>
+            <a href="login.html">Login</a>
+            <a href="index.html">Inicio</a>
+            <a href="lasmejores.html">Top mejores películas</a>
+            <a href="servicios.html">Catálogo</a>
+            <a href="contacto.html">Contacto</a>
+        </div>
+    </nav>
+
+    <section class="login-container">
+        <h2>Iniciar Sesión</h2>
+        <form id="loginForm">
+            <input type="text" id="username" placeholder="Usuario" required>
+            <input type="password" id="password" placeholder="Contraseña" required>
+            <button type="submit">Ingresar</button>
+            <p id="errorMsg" style="color: red; display: none;">Usuario o contraseña incorrectos</p>
+        </form>
+    </section>
+
+    <script>
+        const loginForm = document.getElementById('loginForm');
+        const errorMsg = document.getElementById('errorMsg');
+
+        loginForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const username = document.getElementById('username').value;
+            const password = document.getElementById('password').value;
+
+            // Usuario y contraseña correctos
+            if (username === 'admin' && password === '1234') {
+                window.location.href = 'index.html';
+            } else {
+                errorMsg.style.display = 'block';
+            }
+        });
+    </script>
+
+</body>
+</html>
